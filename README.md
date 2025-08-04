@@ -16,7 +16,7 @@ Export results to CSV
 
 Installation
 1. Clone the repository
-git clone https://github.com/your-username/smart-prioritized-leads.git
+https://github.com/indri345/Smart-Prioritized-Lead-Extractor
 cd smart-prioritized-leads
 2. Create virtual environment (recommended)
 python -m venv venv
