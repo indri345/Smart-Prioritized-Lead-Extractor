@@ -66,7 +66,7 @@ def score_leads(df, keyword, role):
 
         feature_list.append([title_len, has_role, has_key_title, has_key_company, is_target_country])
 
-        base = 40  # lebih tinggi supaya hasil tidak terlalu rendah
+        base = 40  
         if has_role: base += 40
         if has_key_company: base += 20
         if is_target_country: base += 20
